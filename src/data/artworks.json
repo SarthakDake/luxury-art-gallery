@@ -26,11 +26,15 @@
       },
       {
         "size": "36x48 inches",
-        "price": 15000
+        "price": 18000
       },
       {
         "size": "48x60 inches",
         "price": 25000
+      },
+      {
+        "size": "30 * 40 Inches",
+        "price": 15000
       }
     ],
     "defaultSelectedSizeIndex": 1,
@@ -38,7 +42,7 @@
       {
         "url": "https://youtu.be/aqz-KE-bpKQ",
         "title": "Making of",
-        "type": "youtube"
+        "type": "instagram"
       }
     ]
   },
