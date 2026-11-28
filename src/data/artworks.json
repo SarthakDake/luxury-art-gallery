@@ -254,8 +254,12 @@
     "description": "",
     "sizes": [
       {
-        "size": "24x36 inches",
+        "size": "12 Inch Diameter",
         "price": 2500
+      },
+      {
+        "size": "16 Inch Diameter",
+        "price": 4500
       }
     ],
     "defaultSelectedSizeIndex": 0
