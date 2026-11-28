@@ -159,16 +159,24 @@
     "description": "Inspired by the serene beauty of ocean waves, this handcrafted 3D textured artwork brings warmth, depth, and timeless elegance to your space. Framed in premium walnut wood and ready to hang, it’s a perfect statement piece for modern living rooms, bedrooms, offices, and luxury interiors.\n\n* Handmade by Colors N Joy\n* Premium Canvas & Mixed Media\n* Sculpted 3D Texture\n* Walnut-Finish Floating Frame\n* Ready to Hang\n* Timeless Neutral Tones\n* Perfect for Modern & Luxury Interiors\n* Crafted for Lasting Beauty",
     "sizes": [
       {
-        "size": "24x36 inches",
-        "price": 12000
+        "size": "20 x 30 Inches",
+        "price": 7500
       },
       {
-        "size": "36 by 48 inch",
+        "size": "24 x 36 Inch",
+        "price": 9000
+      },
+      {
+        "size": "30 x 40 Inch",
+        "price": 15000
+      },
+      {
+        "size": "36 x 48 Inch",
+        "price": 18000
+      },
+      {
+        "size": "48 x 60",
         "price": 25000
-      },
-      {
-        "size": "20 by 30",
-        "price": 8000
       }
     ],
     "defaultSelectedSizeIndex": 0,
