@@ -68,19 +68,23 @@
         "price": 7500
       },
       {
-        "size": "24 x 36 inches",
+        "size": "24 x 36 Inches",
         "price": 9000
       },
       {
-        "size": "30x40 inches",
+        "size": "30 x 40 Inches",
         "price": 15000
       },
       {
-        "size": "36 * 48 Inches",
+        "size": "36 x 48 Inches",
         "price": 18000
+      },
+      {
+        "size": "48 x 60 Inches",
+        "price": 25000
       }
     ],
-    "defaultSelectedSizeIndex": 1
+    "defaultSelectedSizeIndex": 0
   },
   {
     "id": "art-004",
