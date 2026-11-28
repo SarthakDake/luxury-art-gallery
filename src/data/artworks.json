@@ -119,7 +119,24 @@
         "price": 30000
       }
     ],
-    "defaultSelectedSizeIndex": 0
+    "defaultSelectedSizeIndex": 0,
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DAaFuBPIdTF/?evlk=bmhjNzl6djdrNnp1",
+        "title": "Part -1",
+        "type": "instagram"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DAKsFTrvT7d/?gwpx=aWp3Z3YzbzQyYjRo",
+        "title": "Part -2",
+        "type": "instagram"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DAl8FcMyufC/?dmpr=cDJ1b2o2czlyNnNw",
+        "title": "Final",
+        "type": "instagram"
+      }
+    ]
   },
   {
     "id": "art-005",
