@@ -4,6 +4,7 @@
     "title": "Silent Column 1",
     "slug": "silent-column-1",
     "imageUrl": "/artworks/silent-column-1-cover.png?v=1786162782607",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/silent-column-1-1.heic?v=1786180826158",
       "/artworks/silent-column-1-2.heic?v=1786162873553"
@@ -17,19 +18,19 @@
     "sizes": [
       {
         "size": "20x30 inches",
-        "price": 2500
+        "price": 7500
       },
       {
         "size": "24x36 inches",
-        "price": 2800
+        "price": 9000
       },
       {
         "size": "36x48 inches",
-        "price": 4200
+        "price": 15000
       },
       {
         "size": "48x60 inches",
-        "price": 5800
+        "price": 25000
       }
     ],
     "defaultSelectedSizeIndex": 1,
@@ -46,6 +47,7 @@
     "title": "leaf",
     "slug": "leaf",
     "imageUrl": "/artworks/leaf-cover.png?v=1786171110048",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/leaf-1.heic?v=1784355084644",
       "/artworks/leaf-5.heic?v=1784355142240"
@@ -77,6 +79,7 @@
     "title": "brown",
     "slug": "brown",
     "imageUrl": "/artworks/brown-cover.png?v=1786169849494",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/brown-1.jpg?v=1786169884521"
     ],
@@ -107,6 +110,7 @@
     "title": "Handcrafted 3D Coastal Wave Texture Wall Art",
     "slug": "handcrafted-3d-coastal-wave-texture-wall-art",
     "imageUrl": "/artworks/art-005-cover.webp?v=1782819288855",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/handcrafted-3d-coastal-wave-texture-wall-art-1.heic?v=1786181221445"
     ],
@@ -143,6 +147,7 @@
     "title": "Wave",
     "slug": "wave",
     "imageUrl": "/artworks/wave-cover.png?v=1786162988598",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/wave-1.heic?v=1786181466794",
       "/artworks/wave-2.heic?v=1786181479609",
@@ -175,6 +180,7 @@
     "title": "Art Clock | Olive Green",
     "slug": "art-clock-olive-green",
     "imageUrl": "/artworks/art-007-cover.heic?v=1786175426297",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-007-1.heic?v=1786175484943",
       "/artworks/art-007-2.heic?v=1786175525023"
@@ -198,6 +204,7 @@
     "title": "Art Clock | Purple",
     "slug": "art-clock-purple",
     "imageUrl": "/artworks/art-008-cover.heic?v=1786175949197",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-008-1.heic?v=1786176073744",
       "/artworks/art-008-2.heic?v=1786176151630"
@@ -221,6 +228,7 @@
     "title": "Art Clock | Yellow",
     "slug": "art-clock-yellow",
     "imageUrl": "/artworks/art-clock-yellow-cover.jpg?v=1786179957560",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-clock-yellow-1.jpg?v=1786179517221",
       "/artworks/art-clock-yellow-2.jpg?v=1786179975405",
@@ -245,6 +253,7 @@
     "title": "Art Clock | B & W",
     "slug": "art-clock-b-w",
     "imageUrl": "/artworks/art-clock-b-w-cover.jpg?v=1786179016738",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-clock-b-w-1.jpg?v=1786179046458",
       "/artworks/art-clock-b-w-2.jpg?v=1786179073733",
@@ -269,6 +278,7 @@
     "title": "Art Clock | Green",
     "slug": "art-clock-green",
     "imageUrl": "/artworks/art-clock-green-cover.heic?v=1786180683170",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-011-1.heic?v=1786180459197",
       "/artworks/art-011-2.heic?v=1786180478753"
@@ -292,6 +302,7 @@
     "title": "Brown Palm Arches",
     "slug": "brown-palm-arches",
     "imageUrl": "/artworks/art-012-cover.jpg?v=1786182560237",
+    "coverOrientation": "portrait",
     "galleryImages": [
       "/artworks/art-012-1.heic?v=1786182598853",
       "/artworks/art-012-2.heic?v=1786182698018",
