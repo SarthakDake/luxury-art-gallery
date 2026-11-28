@@ -99,16 +99,24 @@
     "description": "A monochrome composition that treats emptiness as the primary subject rather than the figure.",
     "sizes": [
       {
-        "size": "12x16 inches",
-        "price": 950
+        "size": "20 x 30 Inches",
+        "price": 7500
       },
       {
-        "size": "18x24 inches",
-        "price": 1850
+        "size": "24 x 36 Inches",
+        "price": 9000
       },
       {
-        "size": "22x30 inches",
-        "price": 2750
+        "size": "30 x 40 Inches",
+        "price": 15000
+      },
+      {
+        "size": "36 x 48 Inches",
+        "price": 18000
+      },
+      {
+        "size": "48 x 60 Inches",
+        "price": 30000
       }
     ],
     "defaultSelectedSizeIndex": 0
