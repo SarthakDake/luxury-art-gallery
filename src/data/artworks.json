@@ -17,23 +17,23 @@
     "description": "An upright bronze form with a hand-polished surface that catches ambient light from every angle.",
     "sizes": [
       {
-        "size": "20x30 inches",
+        "size": "20 x 30 Inches",
         "price": 7500
       },
       {
-        "size": "24x36 inches",
+        "size": "24 x 36 inches",
         "price": 9000
       },
       {
-        "size": "36x48 inches",
+        "size": "36 x 48 Inches",
         "price": 18000
       },
       {
-        "size": "48x60 inches",
+        "size": "48 x 60 Inches",
         "price": 25000
       },
       {
-        "size": "30 * 40 Inches",
+        "size": "30 x 40 Inches",
         "price": 15000
       }
     ],
