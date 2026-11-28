@@ -60,16 +60,20 @@
     "description": "Layered translucent washes evoke the first minutes of morning before the city fully wakes.",
     "sizes": [
       {
-        "size": "12x16 inches",
-        "price": 1500
+        "size": "20 x 30 Inches",
+        "price": 7500
       },
       {
-        "size": "24x32 inches",
-        "price": 3100
+        "size": "24 x 36 inches",
+        "price": 9000
       },
       {
         "size": "30x40 inches",
-        "price": 3900
+        "price": 15000
+      },
+      {
+        "size": "36 * 48 Inches",
+        "price": 18000
       }
     ],
     "defaultSelectedSizeIndex": 1
